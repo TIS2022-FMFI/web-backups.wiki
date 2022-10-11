@@ -4,14 +4,14 @@
 This document describes an application that provides backup and restore functionality for websites as per the below requirements.
 
 # Backups:
-## Full backup - makes a full FS backup
-## Incremental backup - makes a copy only of files that were modified since last backup 
+Full backup - makes a full FS backup
+Incremental backup - makes a copy only of files that were modified since last backup 
 
-Backup storage:
+## Backup storage:
 local - stored on the local machine
 remote - stored on a remote server
 
-Configuration file options:
+## Configuration file options:
 id - name
 included file list - for FS backup
 excluded file list -  for FS backup
@@ -25,7 +25,7 @@ minimal number of backups to keep - number
 remote storage address - ip address, credentials
 local storage location - directory
 
-CLI options:
+## CLI options:
 list configured sites
 list backups of each site
 trigger manual backup
@@ -34,7 +34,7 @@ restore specific backup
 
 
 
-Requirements:
+## Requirements:
 
 The application must be a console program
 The application is expected to run on a Linux environment
