@@ -1,49 +1,45 @@
-# Requirements specification
+# Detailed notes from the first meeting with sponsor :
 
+## 27.9.2022
 
-This document describes an application that provides backup and restore functionality for websites as per the below requirements.
+### Requirements: 
+1. 
+The basic concept
+Create a program that will run via cron at a specific time (user-configurable) which will go through the list of all files on the server recursively and will create backups, saving them as an archive.
 
-# Backups:
-* Full backup - makes a full FS backup
-* Incremental backup - makes a copy only of files that were modified since last backup 
+2.
+The application must be a console program. It will also run through the console.
 
-## Backup storage:
-* local - stored on the local machine
-* remote - stored on a remote server
+3.
+Backups must be saved to a local disk and at the same time be copied to a remote server. It is enough to have 1-2 full versions on the local disk.
 
-## Configuration file options:
-* id - name
-* included file list - for FS backup
-* excluded file list -  for FS backup
-* pre_backup script list - (e.g. stop respective instances, dump db, …)
-* post_backup script - (e.g. start respective instances)
-* pre_restore script - 
-* post_restore script - 
-* cron setting for full backup -
-* cron setting for incremental backup -
-* minimal number of backups to keep - number
-* remote storage address - ip address, credentials
-* local storage location - directory
+4.
+The program must have a list of addresses of sites for backup. Also with the possibility of unique settings for each site. 
+(For example, what to include in the backup within a single site, and what not to include. Similar to .gitignore)
 
-## CLI options:
-* list configured sites
-* list backups of each site
-* trigger manual backup
-* restore specific backup
+5.
+The program must work with the configuration file, where it would be possible for example to manage the list of addresses for backups on the basis of requirement number 4.
 
+6.
+The program must be able to perform a full restore of the site with the ability to select the version.
+
+7.
+The program must create backups incrementally and store several different versions, depending on the time interval. Daily version, weekly, monthly for example. The backup timing must also be configurable.
+The program can create more than one full version of a backup. The other versions must be incremental, i.e. include only recent changes compared to the full version.
+
+8.
+The program must be secure because it will have root permissions to perform backups.
 
 
 
-## Requirements:
+**Additional Notes**
+The sites are on different servers and can vary in size.
+Also sites may or may not have a database.
 
-* The application must be a console program
-* The application is expected to run on a Linux environment
-* The application is expected to be distributed as a compiled executable
-* The application must be configured via configuration files containing the configuration file options
-* The application must have a CLI as per the CLI options
-* The application runs with root privileges
-* Backups must be able to be saved to a local disk 
-* Backups must be able to be stored to a remote server. 
-* Backups must be able to be restored to their original location
-* It is enough to have 1-2 full backups on the local disk.
+**Examples of sites**
+https://dai.fmph.uniba.sk/projects/nico/index.php?title=Welcome 
+https://list.fmph.uniba.sk/ 
+https://wiki.robotika.sk/robowiki/index.php?title=RoboWiki
 
+
+## 4.10.2022
