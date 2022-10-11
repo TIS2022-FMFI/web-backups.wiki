@@ -50,3 +50,7 @@ The program can create more than one full version of a backup. The other version
 * Pages should be backed up either to the disk or the database. 
 * The program will then come to the server to back data up, compare the differences from the last backup and save them to the database/disk on the server and local disk(s)
 * there should also be a database, if so, we need to do a sql dump and save the differences to the database/disk again
+
+## 11.10.2022
+
+// TODO
