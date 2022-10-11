@@ -36,14 +36,14 @@ restore specific backup
 
 ## Requirements:
 
-The application must be a console program
-The application is expected to run on a Linux environment
-The application is expected to be distributed as a compiled executable
-The application must be configured via configuration files containing the configuration file options
-The application must have a CLI as per the CLI options
-The application runs with root privileges
-Backups must be able to be saved to a local disk 
-Backups must be able to be stored to a remote server. 
-Backups must be able to be restored to their original location
-It is enough to have 1-2 full backups on the local disk.
+* The application must be a console program
+* The application is expected to run on a Linux environment
+* The application is expected to be distributed as a compiled executable
+* The application must be configured via configuration files containing the configuration file options
+* The application must have a CLI as per the CLI options
+* The application runs with root privileges
+* Backups must be able to be saved to a local disk 
+* Backups must be able to be stored to a remote server. 
+* Backups must be able to be restored to their original location
+* It is enough to have 1-2 full backups on the local disk.
 
