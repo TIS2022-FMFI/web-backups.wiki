@@ -2,7 +2,7 @@
 
 ## 27.9.2022
 
-** Requirements ** 
+**Requirements**
 
 * The basic concept
 Create a program that will run via cron at a specific time (user-configurable) which will go through the list of all files on the server recursively and will create backups, saving them as an archive.
@@ -26,13 +26,13 @@ The program can create more than one full version of a backup. The other version
 
 
 **Additional Notes**
-The sites are on different servers and can vary in size.
-Also sites may or may not have a database.
+* The sites are on different servers and can vary in size.
+* Also sites may or may not have a database.
 
 **Examples of sites**
-https://dai.fmph.uniba.sk/projects/nico/index.php?title=Welcome 
-https://list.fmph.uniba.sk/ 
-https://wiki.robotika.sk/robowiki/index.php?title=RoboWiki
+* https://dai.fmph.uniba.sk/projects/nico/index.php?title=Welcome 
+* https://list.fmph.uniba.sk/ 
+* https://wiki.robotika.sk/robowiki/index.php?title=RoboWiki
 
 
 ## 4.10.2022
