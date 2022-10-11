@@ -43,3 +43,21 @@ https://wiki.robotika.sk/robowiki/index.php?title=RoboWiki
 
 
 ## 4.10.2022
+
+**Github:**
+* Wrong code in hanoi.c (done)
+* Filip is still not as a contributor (done)
+
+**Documentation**
+* The need to start to write down and start recording the catalog of requirements
+* Requirements From last week have to be edited and split into simplier requirements or simplify them into a general description
+
+**Application**
+* It is necessary to create a console program in which the user sets when and which pages should be backed up.
+* Pages should be backed up either to the disk or the database. 
+* The program will then come to the server to back data up, compare the differences from the last backup and save them to the database/disk on the server and local disk(s)
+* there should also be a database, if so, we need to do a sql dump and save the differences to the database/disk again
+
+
+
+## 11.10.2022
