@@ -4,12 +4,12 @@
 This document describes an application that provides backup and restore functionality for websites as per the below requirements.
 
 # Backups:
-> Full backup - makes a full FS backup
-> Incremental backup - makes a copy only of files that were modified since last backup 
+* Full backup - makes a full FS backup
+* Incremental backup - makes a copy only of files that were modified since last backup 
 
 ## Backup storage:
-> local - stored on the local machine
-> remote - stored on a remote server
+* local - stored on the local machine
+* remote - stored on a remote server
 
 ## Configuration file options:
 * id - name
@@ -26,10 +26,10 @@ This document describes an application that provides backup and restore function
 * local storage location - directory
 
 ## CLI options:
-list con> figured sites
-> list backups of each site
-> trigger manual backup
-> restore specific backup
+* list configured sites
+* list backups of each site
+* trigger manual backup
+* restore specific backup
 
 
 
