@@ -3,9 +3,9 @@
 
 This document describes an application that provides backup and restore functionality for websites as per the below requirements.
 
-Backups:
-Full backup - makes a full FS backup
-Incremental backup - makes a copy only of files that were modified since last backup 
+# Backups:
+## Full backup - makes a full FS backup
+## Incremental backup - makes a copy only of files that were modified since last backup 
 
 Backup storage:
 local - stored on the local machine
