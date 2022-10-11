@@ -3,8 +3,7 @@
 ## 27.9.2022
 
 ** Requirements ** 
->
-The basic concept
+> The basic concept
 Create a program that will run via cron at a specific time (user-configurable) which will go through the list of all files on the server recursively and will create backups, saving them as an archive.
 
 >
