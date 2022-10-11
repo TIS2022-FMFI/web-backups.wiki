@@ -1,4 +1,4 @@
-# Detailed notes from the first meeting with sponsor :
+# Detailed notes from meetings with sponsor
 
 ## 27.9.2022
 
