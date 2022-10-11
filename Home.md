@@ -12,7 +12,7 @@ This document describes an application that provides backup and restore function
 > remote - stored on a remote server
 
 ## Configuration file options:
-id * - name
+* id - name
 * included file list - for FS backup
 * excluded file list -  for FS backup
 * pre_backup script list - (e.g. stop respective instances, dump db, …)
