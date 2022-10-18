@@ -1,0 +1,152 @@
+# Notes from team meetings
+
+## 24.9.2022
+
+**Meeting participants**
+
+* Ondrej Makši
+* Filip Lukáč
+* Marek Kukučka
+* Ivan Martynenko
+
+**Goals of the meeting**
+To collate and discuss the initial information received about the project from the client.
+(Filip and Ondrej took notes during the last meeting with the client)
+
+**Goals for the next team meeting**
+
+* In the repository that was created, perform a practical task to learn the functionality of the github.
+* Distribute the roles of the team.
+* All team members should participate.
+
+## 27.9.2022
+
+**Meeting participants**
+
+* Ondrej Makši
+* Filip Lukáč
+* Marek Kukučka
+* Ivan Martynenko
+
+**Goals of the meeting**
+* In the repository that was created, perform a practical task to learn the functionality of the github.
+* Distribute the roles of the team.
+
+**Results of the meeting**
+* The roles were distributed as follows: Ivan Martynenko - work management, Filip Lukáč - communication with the customer, Ondrej Makši - implementation, Marek Kukučka - documentation
+* All team members completed the github tasks as per the instructions.
+
+**New tasks as a result of the meeting**
+
+* Combine all the information previously received from the client with the instructor's comments and create the document "A. Podrobné poznámky zo stretnutia so zadávateľom".
+Assignee - Ivan Martynenko
+
+## 07.10.2022
+
+**Meeting participants**
+
+* Ondrej Makši
+* Filip Lukáč
+* Marek Kukučka
+* Ivan Martynenko
+
+**Goals of the meeting**
+* Discuss the comments received from the instructor on the document "A. Podrobné poznámky zo stretnutia so zadávateľom".
+* Filip is not seen in the repository's contributors.
+
+**Results of the meeting**
+* The team distributed responsibilities for creating the final catalogue of requirements.
+* Creating the original version of the catalogue, formatting and parts of document number 1.* , 3.1 - Ivan
+* Document part number 2.* - Filip
+* Document part number 3.2 - Marek
+* Full review of the document as well as completion of the information - Ondrej
+
+**New tasks as a result of the meeting**
+
+* Create the first version of the initial requirements catalogue according to the assigned responsibilities
+* It is necessary for all team members to be present at the next meeting on the 13.10.2022
+
+## 13.10.2022
+
+**Meeting participants**
+
+* Ondrej Makši
+* Filip Lukáč
+* Marek Kukučka
+* Ivan Martynenko
+
+**Goals of the meeting**
+* Make a pre-check of the requirements catalogue
+* Find out what stage of completion the catalogue is at
+* If possible, help other team members with their part of the job if problems arise
+
+**Results of the meeting**
+* The team discussed and checked the almost complete document
+
+**New tasks as a result of the meeting**
+
+* By Friday (14.10.2022), all the work should be finished and the document should be ready for posting.
+* Once the catalogue of requirements is ready, each team member should do a review and give their opinion on it
+* Marek should change the formatting of section 3.1
+* Once all the steps have been completed, Ondrej should commit and upload the file to the repository
+* When finished, Ivan should change the status of the tasks in the project
+* Filip should then inform the instructor of the completion of the catalogue so that the instructor can give his comments
+
+---
+
+# Detailed notes from meetings with sponsor
+
+## 27.9.2022
+
+**Requirements**
+
+* The basic concept
+Create a program that will run via cron at a specific time (user-configurable) which will go through the list of all files on the server recursively and will create backups, saving them as an archive.
+
+* The application must be a console program. It will also run through the console.
+
+* Backups must be saved to a local disk and at the same time be copied to a remote server. It is enough to have 1-2 full versions on the local disk.
+
+* The program must have a list of addresses of sites for backup. Also with the possibility of unique settings for each site. 
+(For example, what to include in the backup within a single site, and what not to include. Similar to .gitignore)
+
+* The program must work with the configuration file, where it would be possible for example to manage the list of addresses for backups on the basis of requirement number 4.
+
+* The program must be able to perform a full restore of the site with the ability to select the version.
+
+* The program must create backups incrementally and store several different versions, depending on the time interval. Daily version, weekly, monthly for example. The backup timing must also be configurable.
+The program can create more than one full version of a backup. The other versions must be incremental, i.e. include only recent changes compared to the full version.
+
+* The program must be secure because it will have root permissions to perform backups.
+
+
+
+**Additional Notes**
+* The sites are on different servers and can vary in size.
+* Also sites may or may not have a database.
+
+**Examples of sites**
+* https://dai.fmph.uniba.sk/projects/nico/index.php?title=Welcome 
+* https://list.fmph.uniba.sk/ 
+* https://wiki.robotika.sk/robowiki/index.php?title=RoboWiki
+
+
+## 4.10.2022
+
+**Github:**
+* Wrong code in hanoi.c (done)
+* Filip is still not as a contributor (done)
+
+**Documentation**
+* The need to start to write down and start recording the catalog of requirements
+* Requirements From last week have to be edited and split into simplier requirements or simplify them into a general description
+
+**Application**
+* It is necessary to create a console program in which the user sets when and which pages should be backed up.
+* Pages should be backed up either to the disk or the database. 
+* The program will then come to the server to back data up, compare the differences from the last backup and save them to the database/disk on the server and local disk(s)
+* there should also be a database, if so, we need to do a sql dump and save the differences to the database/disk again
+
+## 11.10.2022
+
+// TODO
