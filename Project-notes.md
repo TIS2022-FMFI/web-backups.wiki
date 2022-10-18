@@ -10,7 +10,7 @@
 * Ivan Martynenko
 
 **Goals of the meeting**
-To collate and discuss the initial information received about the project from the client.
+* To collate and discuss the initial information received about the project from the client.
 (Filip and Ondrej took notes during the last meeting with the client)
 
 **Goals for the next team meeting**
