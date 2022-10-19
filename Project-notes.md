@@ -92,6 +92,28 @@ Assignee - Ivan Martynenko
 * When finished, Ivan should change the status of the tasks in the project
 * Filip should then inform the instructor of the completion of the catalogue so that the instructor can give his comments
 
+## 18.10.2022
+
+**Meeting participants**
+
+* Ondrej Makši
+* Filip Lukáč
+* Marek Kukučka
+* Ivan Martynenko
+
+**Goals of the meeting**
+* Discuss the comments received from the instructor
+* Identify the next steps and distribute responsibilities
+
+**New tasks as a result of the meeting**
+
+* Make edits to the catalogue based on instructor's comments - Marek
+* Create new project tasks in the github - Filip
+* Create the first initial version of the project proposal document (Návrh) - Ondrej
+* The next meeting is due to take place on Friday (21.10.2022)
+* Ivan should supervise the tasks according to the distributed responsibilities
+
+
 ---
 
 # Detailed notes from meetings with sponsor
