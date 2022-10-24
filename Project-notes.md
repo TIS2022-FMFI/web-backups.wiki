@@ -113,6 +113,44 @@ Assignee - Ivan Martynenko
 * The next meeting is due to take place on Friday (21.10.2022)
 * Ivan should supervise the tasks according to the distributed responsibilities
 
+## 21.10.2022
+
+**Meeting participants**
+
+* Ondrej Makši
+* Filip Lukáč
+* Marek Kukučka
+* Ivan Martynenko
+
+**Goals of the meeting**
+* Discuss the structure of the Software Design document that Ondrej created
+* Check Marek's additions to the requirements catalog
+
+**New tasks as a result of the meeting**
+
+* Create new tasks on the github related to the Software Design document - Filip
+* Each team member must do their own research and vote on the language to be used in the project (Java or C++)
+* The next meeting is due to take place on Monday (24.10.2022)
+
+## 24.10.2022
+
+**Meeting participants**
+
+* Ondrej Makši
+* Filip Lukáč
+* Marek Kukučka
+* Ivan Martynenko
+
+**Goals of the meeting**
+* Make a commit of the edited requirements catalog
+* Distribute responsibility for sections of the Software Design document
+
+**New tasks as a result of the meeting**
+
+* Create the first versions of the UML diagrams as part of the Software Design document - Ondrej
+* Part 4.1 of the Software Design document - Filip
+* Ivan and Marek should choose the parts of the Software Design document to work on as quickly as possible
+* The next meeting is due to take place on Tuesday (25.10.2022)
 
 ---
 
