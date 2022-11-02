@@ -152,6 +152,28 @@ Assignee - Ivan Martynenko
 * Ivan and Marek should choose the parts of the Software Design document to work on as quickly as possible
 * The next meeting is due to take place on Tuesday (25.10.2022)
 
+## 30.10.2022
+
+**Meeting participants**
+
+* Filip Lukáč
+* Marek Kukučka
+* Ivan Martynenko
+
+**Goals of the meeting**
+* Discuss paragraph 3. of the Software Design document
+* Which structure will be used for log files
+* What extension will be used for log files
+* Directory structure where backups will be stored 
+
+**New tasks as a result of the meeting**
+
+* Implement examples of log file structures - Ivan
+* Discuss examples of file structures and backups with Ondrej at the next meeting
+* Create the initial project structure and commit the Validation Msg pack - Filip
+* Prepare section 2 of the Software Design document and prepare questions on this topic - Marek
+* The next meeting is due to take place on Wednesday (02.11.2022)
+
 ---
 
 # Detailed notes from meetings with sponsor
