@@ -174,6 +174,26 @@ Assignee - Ivan Martynenko
 * Prepare section 2 of the Software Design document and prepare questions on this topic - Marek
 * The next meeting is due to take place on Wednesday (02.11.2022)
 
+## 02.11.2022
+
+**Meeting participants**
+
+* Filip Lukáč
+* Marek Kukučka
+* Ivan Martynenko
+* Ondrej Makši
+
+**Goals of the meeting**
+* Discuss paragraph 2. of the Software Design document
+* Discuss examples of file structures and backups
+
+**New tasks as a result of the meeting**
+
+* Make the agreed changes to the paragraph 3. of the Software Design document  - Ivan
+* Part 5.2 of the Software Design - Ondrej
+* Add information to part 2 of the Software Design - Marek
+* The next meeting is due to take place on Tuesday (08.11.2022)
+
 ---
 
 # Detailed notes from meetings with sponsor
