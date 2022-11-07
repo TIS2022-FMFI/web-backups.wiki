@@ -192,6 +192,7 @@ Assignee - Ivan Martynenko
 * Make the agreed changes to the paragraph 3. of the Software Design document  - Ivan
 * Part 5.2 of the Software Design - Ondrej
 * Add information to part 2 of the Software Design - Marek
+* Rework part 4 of the Software Design, add flags - Filip
 * The next meeting is due to take place on Tuesday (08.11.2022)
 
 ---
