@@ -212,6 +212,26 @@ Assignee - Ivan Martynenko
 * Based on the comments received on the Software Design document, each team member should make changes to the part of the document they are responsible for
 * The next meeting is due to take place on Thursday (10.11.2022)
 
+## 10.11.2022
+
+**Meeting participants**
+
+* Filip Lukáč
+* Marek Kukučka
+* Ivan Martynenko
+
+** Absentees **
+* Ondrej Makši 
+
+**Goals of the meeting**
+* Check whether additions have been made to the Software Design document 
+
+**New tasks as a result of the meeting**
+
+* Write to the sponsor about the catalogue of requirements - Filip
+* The team should meet live on Sunday (13.11.2022) to create a more detailed version of UML diagrams
+
+
 ---
 
 # Detailed notes from meetings with sponsor
