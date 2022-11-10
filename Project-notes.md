@@ -220,7 +220,7 @@ Assignee - Ivan Martynenko
 * Marek Kukučka
 * Ivan Martynenko
 
-** Absentees **
+**Absentees**
 * Ondrej Makši 
 
 **Goals of the meeting**
