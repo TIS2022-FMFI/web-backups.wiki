@@ -243,11 +243,11 @@ Assignee - Ivan Martynenko
 * Ondrej Makši 
 
 **Goals of the meeting**
-* Сreate a detailed version of UML diagrams 
-* * Sequence diagram
-* * Use-case
-* * State diagram
-* * Deployment diagram
+Сreate a detailed version of UML diagrams:
+* Sequence diagram
+* Use-case
+* State diagram
+* Deployment diagram
 
 **New tasks as a result of the meeting**
 
