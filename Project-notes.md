@@ -231,6 +231,29 @@ Assignee - Ivan Martynenko
 * Write to the sponsor about the catalogue of requirements - Filip
 * The team should meet live on Sunday (13.11.2022) to create a more detailed version of UML diagrams
 
+## 13.11.2022
+
+**Meeting participants**
+
+* Filip Lukáč
+* Marek Kukučka
+* Ivan Martynenko
+
+**Absentees**
+* Ondrej Makši 
+
+**Goals of the meeting**
+* Сreate a detailed version of UML diagrams 
+** Sequence diagram
+** Use-case
+** State diagram
+** Deployment diagram
+
+**New tasks as a result of the meeting**
+
+* Create an digital representation of the created diagrams and add them to the document - Filip, Ivan, Marek
+
+
 
 ---
 
