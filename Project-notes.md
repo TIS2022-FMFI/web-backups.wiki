@@ -254,6 +254,26 @@ Assignee - Ivan Martynenko
 
 * Create an digital representation of the created diagrams and add them to the document - Filip, Ivan, Marek
 
+## 15.11.2022
+
+**Meeting participants**
+
+* Filip Lukáč
+* Marek Kukučka
+* Ivan Martynenko
+
+**Absentees**
+* Ondrej Makši 
+
+**Goals of the meeting**
+* Discuss sponsor comments on the Software Design document 
+
+**New tasks as a result of the meeting**
+
+* Add new tasks to the Backlog - Ivan
+* Make edits to diagrams based on sponsor comments
+* Distribution of work to discuss during the next meeting
+* The next meeting is due to take place on Thursday (17.11.2022)
 
 
 ---
