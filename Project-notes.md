@@ -275,6 +275,50 @@ Assignee - Ivan Martynenko
 * Distribution of work to discuss during the next meeting
 * The next meeting is due to take place on Thursday (17.11.2022)
 
+## 17.11.2022
+
+**Meeting participants**
+
+* Filip Lukáč
+* Marek Kukučka
+* Ivan Martynenko
+
+**Absentees**
+* Ondrej Makši 
+
+**Goals of the meeting**
+* Separate the work and discuss the next steps of the team
+
+**New tasks as a result of the meeting**
+
+* Add new tasks with test scenarios (CLI, manual backups, automatic restore) - Ivan
+* Find a Java parser for commands in the console - Ivan
+* Make changes to the use-case diagram - Filip
+* Add Sequence diagram - Marek
+* The next meeting is due to take place on Monday (21.11.2022)
+
+## 21.11.2022
+
+**Meeting participants**
+
+* Filip Lukáč
+* Marek Kukučka
+* Ivan Martynenko
+
+**Absentees**
+* Ondrej Makši 
+
+**Goals of the meeting**
+* Summarize the work and identify topics for tomorrow's meeting with the sponsor
+* Chosen logger - "log4j"
+* Chosen CLI parser - "common-cli"
+
+**New tasks as a result of the meeting**
+* Use case diagram will be added tonight - Filip
+* Sequence diagram will be added tonight - Marek
+* Complete the structure of backup storage in the Data Model - Ivan
+
+
 
 ---
 
