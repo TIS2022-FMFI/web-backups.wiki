@@ -318,6 +318,36 @@ Assignee - Ivan Martynenko
 * Sequence diagram will be added tonight - Marek
 * Complete the structure of backup storage in the Data Model - Ivan
 
+## 24.11.2022
+
+**Meeting participants**
+
+* Filip Lukáč
+* Marek Kukučka
+* Ivan Martynenko
+
+**Goals of the meeting**
+* Determine which components will be described in part 6. of Software Design
+
+**New tasks as a result of the meeting**
+* Exception handler, AppRun handler, Logger, Parsing options - Ivan
+* Enable, Disable, Send email message, Edit config files - Marek
+* List management, backup management, Restore management - Filip
+
+## 28.11.2022
+
+**Meeting participants**
+
+* Filip Lukáč
+* Marek Kukučka
+* Ivan Martynenko
+
+**Goals of the meeting**
+* Check the components described by team members
+
+**New tasks as a result of the meeting**
+* Make commit with updated Software Design doc - Ivan
+* Next steps to be discussed on Tuesday (29.11) after meeting with sponsor
 
 
 ---
