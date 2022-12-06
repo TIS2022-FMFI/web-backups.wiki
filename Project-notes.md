@@ -349,6 +349,22 @@ Assignee - Ivan Martynenko
 * Make commit with updated Software Design doc - Ivan
 * Next steps to be discussed on Tuesday (29.11) after meeting with sponsor
 
+## 03.12.2022
+
+**Meeting participants**
+
+* Filip Lukáč
+* Marek Kukučka
+* Ivan Martynenko
+
+**Goals of the meeting**
+* Distribute the work on the implementation of the project modules
+
+**New tasks as a result of the meeting**
+* Command Parser & Config modules - Ivan
+* Connection to the remote server - Marek
+* AppRun module &  basic structure - Filip
+
 
 ---
 
