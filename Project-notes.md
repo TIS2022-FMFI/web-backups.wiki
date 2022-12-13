@@ -365,6 +365,22 @@ Assignee - Ivan Martynenko
 * Connection to the remote server - Marek
 * AppRun module &  basic structure - Filip
 
+## 07.12.2022
+
+**Meeting participants**
+
+* Filip Lukáč
+* Marek Kukučka
+* Ivan Martynenko
+
+**Goals of the meeting**
+* Discuss sponsor comments
+* Distribute the next tasks and responsibilities
+
+**New tasks as a result of the meeting**
+* Backup & Restore utils - Marek
+* List, disable, enable utils - Filip
+
 
 ---
 
